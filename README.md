@@ -54,18 +54,6 @@ USB camera --> PYNQ-Z1 Linux/ARM (V4L2 + MJPEG)
 
 The two evaluations use different preprocessing and test conditions. They are not a controlled head-to-head benchmark. The dataset has 26 classes with 1,000 images per letter. A prior 32x32 FPGA round-trip test reported about 30 FPS, but that is **not** the end-to-end AI recognition rate.
 
-## Repository layout
-
-Recommended folders to include when publishing the actual, tested project:
-
-- `pynq/` — Board USB camera server, PYNQ notebooks, overlay startup instructions.
-- `fpga/` — Your authored HDL/Tcl/XDC, project setup, generated `.bit` and `.hwh` if applicable.
-- `gui/` — Actual Windows GUI source, hand tracker, predictor, requirements, model download instructions.
-- `results/` — Evaluation CSV, aggregate metrics, timing tests, screenshots, and plots.
-- `paper/` — IEEE paper `.tex` and final PDF.
-- `presentation/` — Final `.pptx`, voice-over video link if used.
-
-Do not commit the 1.6 GB SignAlphaSet archive or the Python virtual environment. Keep third-party pretrained models and datasets properly credited and redistribute them only when their licenses permit.
 
 ## References and credits
 
