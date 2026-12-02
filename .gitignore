@@ -1,0 +1,49 @@
+# Python environments, generated files, caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# Training datasets are too large to version in this project
+SignAlphaSet.zip
+**/SignAlphaSet.zip
+**/SignAlphaSet/
+Signs-to-Text-master.zip
+**/Signs-to-Text-master.zip
+data/raw/
+data/asl_dataset/
+
+# Training runs and experimental artifacts (keep small final reports explicitly)
+runs/
+wandb/
+lightning_logs/
+
+# User-specific configuration, credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Vivado temporary projects/cache (keep your HDL, Tcl, .bit and .hwh if small)
+.Xil/
+.cache/
+.ip_user_files/
+*.jou
+*.str
+*.wdb
+*.vcd
+
+# Local LaTeX build files (keep final PDF if required)
+*.aux
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
